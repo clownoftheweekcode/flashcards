@@ -1,0 +1,57 @@
+#cardAnswer {
+    height:15px;
+    resize:none;
+    width:300px;
+    margin: 10px auto;
+}
+#cardQuestion {
+    height:150px;
+    resize:none;
+    width:300px;
+    margin: 10px auto;
+    /* margin: 0px auto; */
+}
+#createNewCard textarea{
+    display:flex;
+}
+#createCardBtn, #cancelCardBtn {
+    display:block;
+    margin:0 auto;
+}
+#cardControls button {
+    margin:0 5px;
+}
+#cardControls{
+display: flex;
+justify-content: center;
+}
+
+#createNewCard {
+    transform: translate(-50%, -50%);
+    position:absolute;
+    background-color:gray;
+    padding:5px 10px;
+    border-radius: 15px;
+    width:310px;
+    top:50%;
+    left:50%;
+}
+#createNewCard button {
+    margin-bottom:5px;
+}
+#createCardBtns {
+    display:flex;
+}
+#flashCard {
+    background-color: rgb(235, 236, 255);
+    height:250px;
+    width:450px;
+    border-radius: 15px;
+    margin:auto;
+}
+#createNewCardBtn {
+    margin:auto;
+}
+#cardIndex {
+    text-align:center;
+}

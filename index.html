@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel = "stylesheet" href = "style.css">
+    </head>
+    <body>
+        <button style = "display: flex; justify-content: center;" id = "createNewCardBtn">add new card</button>
+        <div id = "cardIndex">
+            <p>1/1</p>
+        </div>
+
+        <div id = "flashCard">
+            <p id = "flashCardText"></p>
+        </div>
+        <div id = "cardControls">
+            <button id = "prevCard"><</button>
+            <button id = "nextCard">></button>
+        </div>
+        <div id = "createNewCard">
+            <textarea placeholder="answer..." id = "cardAnswer"></textarea>
+            <textarea placeholder="question..." id = "cardQuestion"></textarea>
+            <div id = "createCardBtns">
+                <button id = "createCardBtn">submit</button>
+                <button id = "cancelCardBtn">cancel</button>
+            </div>
+        </div>
+        <script src = "script.js"></script>
+    </body>
+</html>
